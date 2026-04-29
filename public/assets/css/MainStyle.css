@@ -1,0 +1,18 @@
+.login-card:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+  mask: linear-gradient(red 0 0) padding-box exclude, linear-gradient(red 0 0);
+  pointer-events: none;
+  background: linear-gradient(317deg, #13fdfd 0%, rgba(19, 215, 253, .2) 38.23%, rgba(19, 191, 253, .2) 62.96%, #139bfd 100%) border-box;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity .5s ease;
+  will-change: opacity;
+}
+body{
+  font-size: 15px !important;
+}
