@@ -1,18 +1,36 @@
-.login-card:before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  border: 1px solid transparent;
-  box-sizing: border-box;
-  mask: linear-gradient(red 0 0) padding-box exclude, linear-gradient(red 0 0);
-  pointer-events: none;
-  background: linear-gradient(317deg, #13fdfd 0%, rgba(19, 215, 253, .2) 38.23%, rgba(19, 191, 253, .2) 62.96%, #139bfd 100%) border-box;
-  z-index: 1;
-  opacity: 0;
-  transition: opacity .5s ease;
-  will-change: opacity;
+.layout-wrapper {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8fafc;
 }
-body{
-  font-size: 15px !important;
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-left: 280px; /* Width of expanded sidebar */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar-collapsed .main-content {
+    margin-left: 80px;
+}
+
+.content-body {
+    padding: 60px 15px 15px 15px; /* Top padding to account for fixed header (70px + 30px gap) */
+    min-height: calc(100vh - 70px);
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .main-content {
+        margin-left: 240px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 0 !important;
+        width: 100%;
+    }
 }

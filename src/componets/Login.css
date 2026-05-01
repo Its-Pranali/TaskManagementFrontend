@@ -176,6 +176,248 @@
   font-size: 0.85rem !important;
 }
 
+.tmp-btn.tmp-modern-button {
+  position: relative;
+  border: 1px solid #ffffff80;
+  transition-property: all;
+  transition-duration: .3s;
+  transition-timing-function: ease;
+  overflow: hidden;
+}
+
+.tmp-btn.btn-border {
+  background: transparent;
+  /* border: 2px solid var(--color-border); */
+  color: #d6d6d6;
+  line-height: 57px;
+}
+
+.tmp-btn {
+  cursor: pointer;
+  padding: 0 30px;
+  height: 60px;
+  line-height: 60px;
+  font-size: 16px;
+  letter-spacing: .5px;
+  font-weight: 500;
+  display: inline-block;
+  z-index: 1;
+  transition: all .4s ease-in-out;
+  outline: none;
+  font-family: "Poppins", serif;
+  text-transform: capitalize;
+}
+
+.radius-round {
+  border-radius: 500px !important;
+}
+
+.tmp-btn.hover-icon-reverse .icon-reverse-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tmp-btn.btn-border {
+  background: transparent;
+  border: 2px solid #0c1f2e;
+  color: #d6d6d6;
+  line-height: 57px;
+}
+
+.tmp-btn.hover-icon-reverse .btn-text {
+  display: inline-block;
+  transition: transform .6s .125s cubic-bezier(.1, .75, .25, 1);
+  margin-inline-start: -23px;
+  color: #fff;
+}
+
+.tmp-btn.tmp-modern-button .btn-hack {
+  pointer-events: none;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0) padding-box;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0) padding-box;
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  border-radius: 500px;
+}
+
+.tmp-btn.tmp-modern-button .btn-hack::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 290px;
+  background: conic-gradient(from 148deg, transparent 46%, #ffffff 50%, transparent 54%);
+  z-index: 1;
+  border-radius: inherit;
+  animation: animate 4s linear infinite;
+}
+
+@keyframes animate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.tmp-btn.tmp-modern-button .btn-bg {
+  z-index: -1;
+  pointer-events: none;
+  object-fit: cover;
+  border-radius: inherit;
+  width: 100%;
+  height: 100%;
+  transition-property: all;
+  transition-duration: .3s;
+  transition-timing-function: ease;
+  position: absolute;
+  inset: 0;
+}
+
+.tmp-btn.tmp-modern-button .btn-bg-hover {
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  object-fit: cover;
+  border-radius: inherit;
+  width: 100%;
+  height: 100%;
+  transition-property: all;
+  transition-duration: .3s;
+  transition-timing-function: ease;
+  position: absolute;
+  inset: 0;
+}
+
+.tmp-btn.hover-icon-reverse .btn-icon {
+  display: inline-block;
+  position: relative;
+  top: -1px;
+  transition: opacity .4s .25s, transform .6s .25s;
+  transition-timing-function: cubic-bezier(.1, .75, .25, 1);
+}
+
+.tmp-btn i {
+  padding-left: 6px;
+  display: inline-block;
+  position: relative;
+  font-size: 17px;
+}
+
+.tmp-btn .fn__svg {
+  width: 18px;
+  height: 18px;
+}
+
+svg:not(:root) {
+  overflow: hidden;
+}
+
+.fn__svg {
+  fill: currentColor;
+  width: 14px;
+  height: 14px;
+}
+
+.tmp-btn.hover-icon-reverse .btn-icon+.btn-icon {
+  margin-inline-end: 0;
+  margin-inline-start: 8px;
+  display: inline-block;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition-delay: 0s;
+  order: -2;
+}
+
+.tmp-btn.hover-icon-reverse .btn-icon {
+  display: inline-block;
+  position: relative;
+  color: #fff;
+  top: -1px;
+  transition: opacity .4s .25s, transform .6s .25s;
+  transition-timing-function: cubic-bezier(.1, .75, .25, 1);
+}
+
+.tmp-btn.hover-icon-reverse .btn-icon+.btn-icon i {
+  padding-left: 0;
+  padding-right: 6px;
+}
+
+.tmp-btn .fn__svg {
+  width: 18px;
+  height: 18px;
+}
+
+.tmp-btn.tmp-modern-button.active,
+.tmp-btn.tmp-modern-button:hover {
+  background: transparent;
+}
+
+.tmp-btn.btn-border:hover {
+  /* background: var(--color-primary); */
+  border-color: #139bfd;
+  color: #fff;
+}
+
+.tmp-btn.tmp-modern-button.active .btn-bg-hover,
+.tmp-btn.tmp-modern-button:hover .btn-bg-hover {
+  opacity: 1;
+}
+
+.tmp-btn.active.hover-icon-reverse .btn-icon+.btn-icon,
+.tmp-btn:hover.hover-icon-reverse .btn-icon+.btn-icon {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: .225s;
+}
+
+.tmp-btn.hover-icon-reverse .btn-icon+.btn-icon {
+  margin-inline-end: 0;
+  margin-inline-start: 8px;
+  display: inline-block;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition-delay: 0s;
+  order: -2;
+}
+
+.tmp-btn.active.hover-icon-reverse .btn-icon,
+.tmp-btn:hover.hover-icon-reverse .btn-icon {
+  opacity: 0;
+  transition-delay: 0s;
+  transform: translateX(10px);
+}
+
+.temp-btn {
+  height: 40px !important;
+  padding: 0 15px;
+  font-family: "Lato", Sans-serif;
+  font-size: 16px;
+  line-height: 35px !important;
+
+}
+
+.tmp-btn.active.hover-icon-reverse .btn-text,
+.tmp-btn:hover.hover-icon-reverse .btn-text {
+  transition-delay: .1s;
+  transform: translateX(23px);
+}
+
 /* Responsive adjustments */
 @media (max-width: 992px) {
   .login-section {
